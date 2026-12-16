@@ -1,10 +1,6 @@
-<pre align="center">
-█▀▀▀▀▀▀▀█▀▀▀▀▀▀▀█▀▀▀▀▀▀▀█▀▀▀▀▀▀▀█
-█   ▄▄▄▄█   ▄   █   ▄▄▄▄█▄▄   ▄▄█
-█       █       █       ███   ███
-█   █████   █   █▀▀▀▀   ███   ███
-█▄▄▄█████▄▄▄█▄▄▄█▄▄▄▄▄▄▄███▄▄▄███
-</pre>
+<p align="center">
+  <img src="logo.svg" alt="fast" style="height: 64px">
+</p>
 
 <p align="center">
   FAST is a Shell Traverser
